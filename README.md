@@ -148,7 +148,7 @@ $ history
 * No external `-c` flag required; shell reads input from stdin.
 
 ## License
-This project is licensed under the ISC License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Contributing
 Contributions are welcome! Please open an issue or pull request.
