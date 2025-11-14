@@ -11,8 +11,6 @@ A simple Unix-like shell written in C++ with support for:
 
 This project uses **CMake**, **GNU Readline**, and **GoogleTest** for testing.
 
----
-
 ## Requirements
 
 * C++23 compatible compiler (Clang, GCC)
@@ -20,8 +18,6 @@ This project uses **CMake**, **GNU Readline**, and **GoogleTest** for testing.
 * GNU Readline library
 * GoogleTest (fetched automatically by CMake)
 * Unix-like OS (macOS/Linux)
-
----
 
 ## Build & Run
 
@@ -78,8 +74,6 @@ The shell reads commands from stdin and supports all implemented features.
 ./build.sh help
 ```
 
----
-
 ## Features
 
 ### Built-in commands
@@ -110,8 +104,6 @@ The shell reads commands from stdin and supports all implemented features.
 
 * Press **TAB** to autocomplete built-ins and external commands.
 * Supports partial matches.
-
----
 
 ## Project Structure
 
@@ -148,8 +140,6 @@ $ history
 4 pwd
 5 echo Testing pipes | tr ' ' '\n'
 ```
-
----
 
 ## Notes
 
