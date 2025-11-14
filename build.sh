@@ -64,6 +64,11 @@ function run_tests() {
     fi
 }
 
+function format_code() {
+    echo "=== Formatting C++ code with clang-format ==="
+    find . -type f \( -name "*.cpp" -o -name "*.hpp" \) -exec clang-format -i {} +
+}
+
 COMMAND="$1"
 ARG="$2"
 
@@ -79,6 +84,9 @@ case "$COMMAND" in
         ;;
     clean)
         clean_build
+        ;;
+    format)
+        format_code
         ;;
     help | "")
         show_help
