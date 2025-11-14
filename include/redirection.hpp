@@ -24,7 +24,7 @@ private:
         std::string filename;
     };
 
-    static Target detect_type(const std::string& token);
+    static Target detect_type(std::string_view token);
     bool apply_redirection(const Target& target);
 
     int saved_stdout_ = -1;

@@ -4,5 +4,5 @@
 
 class Parser {
 public:
-    static std::vector<std::string> tokenize(const std::string& input);
+    static std::vector<std::string> tokenize(std::string_view input);
 };

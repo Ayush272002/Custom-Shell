@@ -8,8 +8,8 @@
 
 Redirection::~Redirection() { restore(); }
 
-Redirection::Target Redirection::detect_type(const std::string& token) {
-    static const std::unordered_map<std::string, Type> kMap = {
+Redirection::Target Redirection::detect_type(const std::string_view token) {
+    static const std::unordered_map<std::string_view, Type> kMap = {
         {">", Type::Stdout},         {"1>", Type::Stdout},
         {"2>", Type::Stderr},        {">>", Type::StdoutAppend},
         {"1>>", Type::StdoutAppend}, {"2>>", Type::StderrAppend}};

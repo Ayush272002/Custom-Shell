@@ -91,13 +91,13 @@ char* Shell::builtin_generator(const char* text, int state) {
     return nullptr;
 }
 
-char** Shell::builtin_completion(const char* text, int start, int end) {
+char** Shell::builtin_completion(const char* text, const int start, const int end) {
     (void)start;
     (void)end;
     return rl_completion_matches(text, builtin_generator);
 }
 
-std::vector<std::string> Shell::collect_externals(const std::string& prefix) {
+std::vector<std::string> Shell::collect_externals(std::string_view prefix) {
     std::vector<std::string> matches;
 
     if (const char* path_env = std::getenv("PATH")) {

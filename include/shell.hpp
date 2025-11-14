@@ -12,7 +12,7 @@ private:
     static char* builtin_generator(const char* text, int state);
     static char** builtin_completion(const char* text, int start, int end);
     static std::vector<std::string> collect_externals(
-        const std::string& prefix);
+        std::string_view prefix);
     void run_pipeline(const std::vector<std::string>& tokens);
     static void load_history();
 

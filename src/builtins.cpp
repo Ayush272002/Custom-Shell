@@ -25,7 +25,7 @@ Builtins::Builtins() {
         {"history", &Builtins::handle_history}};
 }
 
-bool Builtins::is_builtin(const std::string& cmd) const {
+bool Builtins::is_builtin(const std::string_view cmd) const {
     return handlers_.contains(cmd);
 }
 

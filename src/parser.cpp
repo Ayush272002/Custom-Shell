@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-std::vector<std::string> Parser::tokenize(const std::string& input) {
+std::vector<std::string> Parser::tokenize(const std::string_view input) {
     std::vector<std::string> tokens;
     std::string current;
     char quote = '\0';
